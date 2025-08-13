@@ -1,0 +1,24 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario de Productos</title>
+</head>
+<body>
+
+    <h1>Inventario de Productos</h1>
+    <input id="nombre" type="text" placeholder="Nombre del producto">
+    <input id="precio" min="1" type="number" placeholder="Precio">
+    <button id="agregar">Agregar producto</button>
+
+    <h2>Lista de Productos</h2>
+    <ul id="lista"></ul>
+
+    <h3>Total:</h3>
+    <p id="total"></p>
+
+    <h3>Filtrar por precio mínimo:</h3>
+    <input type="number" min="0" id="precioFiltro" placeholder="Precio mínimo">
+    <button id="btnFiltrarPrecio">Filtrar</button>
+    <script src="js.js"></script>
+</body>
+</html>
